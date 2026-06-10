@@ -52,7 +52,7 @@ const Sidebar = ({ isCollapsed, setIsCollapsed }) => {
     <>
       <button
         onClick={() => setMobileMenu(true)}
-        className="lg:hidden fixed top-4 left-4 z-[60] bg-gray-900 text-white p-2 rounded-lg shadow-lg"
+        className="lg:hidden fixed top-4 left-4 z-60 bg-gray-900 text-white p-2 rounded-lg shadow-lg"
       >
         ☰
       </button>
